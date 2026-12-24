@@ -1,0 +1,83 @@
+{
+    "version": 1,
+    "name": "TestInputActions",
+    "maps": [
+        {
+            "name": "Gameplay",
+            "id": "0ce72abc-a25d-411d-a257-70a149f59199",
+            "actions": [
+                {
+                    "name": "Fire",
+                    "type": "Button",
+                    "id": "b1f8333f-cdbe-441f-a9a6-99dbad5b8fc5",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "a9a00438-afd1-4800-8bba-861b16e759b5",
+                    "path": "<Keyboard>/space",
+                    "interactions": "Press(pressPoint=1,behavior=2)",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Fire",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "UI",
+            "id": "f0103d06-3988-4c43-bddd-2326fa214f55",
+            "actions": [
+                {
+                    "name": "Btn_Space",
+                    "type": "Button",
+                    "id": "cac1a235-8204-49bb-b4e0-4c03ea7c13b0",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Clear",
+                    "type": "Button",
+                    "id": "55127043-02cc-4851-a5c9-d36290c3109b",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "2f905589-3b4f-4c12-8a7c-a398fbf90c1d",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Btn_Space",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3d806797-0228-470c-87fa-1a2ac039ee9e",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Clear",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
